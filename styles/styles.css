@@ -1,0 +1,159 @@
+/* ===========================================================
+   CampusSense AI Professional Theme
+=========================================================== */
+
+/* Hide Streamlit default UI */
+#MainMenu {visibility:hidden;}
+footer {visibility:hidden;}
+header {visibility:hidden;}
+
+/* ---------- App ---------- */
+
+.stApp{
+    background:#F4F7FB;
+}
+
+/* Main Container */
+
+.block-container{
+    padding-top:1.5rem;
+    padding-bottom:2rem;
+    max-width:1400px;
+}
+
+/* ---------- Sidebar ---------- */
+
+section[data-testid="stSidebar"]{
+
+    background:#0F172A;
+    border-right:1px solid #1E293B;
+
+}
+
+section[data-testid="stSidebar"] *{
+
+    color:white;
+
+}
+
+/* ---------- Buttons ---------- */
+
+.stButton>button{
+
+    width:100%;
+    height:45px;
+
+    border-radius:10px;
+
+    border:none;
+
+    background:#14B8A6;
+
+    color:white;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.stButton>button:hover{
+
+    background:#0F766E;
+
+}
+
+/* ---------- Metrics ---------- */
+
+div[data-testid="stMetric"]{
+
+    background:white;
+
+    padding:15px;
+
+    border-radius:15px;
+
+    box-shadow:0 4px 15px rgba(0,0,0,.08);
+
+}
+
+/* ---------- Dataframe ---------- */
+
+div[data-testid="stDataFrame"]{
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+}
+
+/* ---------- Expander ---------- */
+
+details{
+
+    border-radius:12px;
+
+    background:white;
+
+    padding:10px;
+
+}
+
+/* ---------- Inputs ---------- */
+
+input{
+
+    border-radius:10px !important;
+
+}
+
+/* ---------- Select ---------- */
+
+div[data-baseweb="select"]{
+
+    border-radius:10px;
+
+}
+
+/* ---------- File Uploader ---------- */
+
+section[data-testid="stFileUploader"]{
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:15px;
+
+}
+
+/* ---------- Charts ---------- */
+
+.js-plotly-plot{
+
+    border-radius:15px;
+
+}
+
+/* ---------- Success ---------- */
+
+.stAlert{
+
+    border-radius:12px;
+
+}
+
+
+
+
+
+
+
+
+
+
+/* Hide default multipage navigation */
+
+section[data-testid="stSidebarNav"]{
+    display:none;
+}
