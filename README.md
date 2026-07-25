@@ -20,6 +20,10 @@
 
 <img src="https://img.shields.io/badge/License-Educational-blueviolet?style=for-the-badge"/>
 
+<img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Open%20Source-Yes-brightgreen?style=for-the-badge"/>
+
 </p>
 
 ---
@@ -72,7 +76,7 @@ CampusSense AI transforms operational campus data into actionable sustainability
 
 ---
 
-<h2 id="overview">📌 Overview</h2>
+## 📌 Overview
 
 CampusSense AI is an enterprise-grade Smart Campus Sustainability Monitoring System that combines Artificial Intelligence, Machine Learning, Predictive Analytics, and Generative AI to improve environmental sustainability within educational institutions.
 
@@ -100,7 +104,7 @@ The platform converts operational data into meaningful sustainability intelligen
 
 ---
 
-<h2 id="business-problem">🎯 Business Problem</h2>
+## 🎯 Business Problem
 
 Educational institutions generate a significant amount of operational and environmental data every day. However, most campuses still depend on manual monitoring systems, making sustainability management inefficient and reactive.
 
@@ -124,12 +128,12 @@ Common challenges include:
 
 - Difficulty generating executive sustainability reports
 
-CampusSense AI addresses these challenges by integrating Artificial Intelligence, Machine Learning, Google Gemini AI, and interactive dashboards into one intelligent sustainability platform.
+CampusSense AI addresses these challenges by integrating Machine Learning, Google Gemini AI, Predictive Analytics, ESG Intelligence, and Interactive Dashboards into a unified smart-campus platform that supports proactive decision-making and sustainable campus operations.
 
 
 ---
 
-<h2 id="project-objectives">🎯 Project Objectives</h2>
+## 🎯 Project Objectives
 
 The primary objective of **CampusSense AI** is to build an intelligent, AI-driven sustainability platform that enables educational institutions to monitor environmental resources efficiently while supporting data-driven decision-making.
 
@@ -150,7 +154,7 @@ CampusSense AI transforms raw operational records into intelligent sustainabilit
 
 ---
 
-<h2 id="key-features">✨ Key Features</h2>
+## ✨ Key Features
 
 ### 🤖 Artificial Intelligence
 
@@ -158,6 +162,7 @@ CampusSense AI transforms raw operational records into intelligent sustainabilit
 - AI Sustainability Assistant
 - AI Executive Report Generator
 - Smart Decision Support System
+- Personalized Sustainability Recommendations
 
 ---
 
@@ -220,8 +225,7 @@ CampusSense AI transforms raw operational records into intelligent sustainabilit
 - Role-Based Authentication
 
 ---
-
-<h2 id="technology-stack">🛠 Technology Stack</h2>
+## 🛠 Technology Stack
 
 | Category | Technologies |
 |-----------|--------------|
@@ -241,7 +245,7 @@ CampusSense AI transforms raw operational records into intelligent sustainabilit
 
 ---
 
-<h2 id="ai-workflow">🤖 AI Workflow</h2>
+## 🤖 AI Workflow
 
 ```text
                       ┌─────────────────────────┐
@@ -285,7 +289,7 @@ AI Assistant     Executive Reports    Dashboard
 
 ---
 
-<h2 id="project-architecture">🏗 Project Architecture</h2>
+## 🏗 Project Architecture
 
 ```text
                     CampusSense AI
@@ -345,7 +349,7 @@ Dashboard
    └── History
 ---
 ```
-<h2 id="folder-structure">📂 Project Structure</h2>
+## 📂 Project Structure
 
 ```text
 CampusSense-AI/
@@ -396,12 +400,12 @@ CampusSense-AI/
 
 ---
 
-<h2 id="installation-guide">⚙ Installation Guide</h2>
+## ⚙ Installation Guide 
 
 ### 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/CampusSense-AI.git
+git clone https://github.com/Himanshu-gudiyan/AI-Smart-Campus-Sustainability-System.git
 ```
 
 ---
@@ -409,7 +413,7 @@ git clone https://github.com/yourusername/CampusSense-AI.git
 ### 2️⃣ Move into Project
 
 ```bash
-cd CampusSense-AI
+cd AI-Smart-Campus-Sustainability-System
 ```
 
 ---
@@ -440,7 +444,7 @@ streamlit run app.py
 
 ---
 
-<h2 id="how-to-run">▶ How to Run</h2>
+## ▶ How to Run
 
 1. Register a new account.
 2. Login securely.
@@ -455,9 +459,7 @@ streamlit run app.py
 
 ---
 
----
-
-<h2 id="application-pages">🖥 Application Pages</h2>
+## 🖥 Application Pages
 
 CampusSense AI provides a complete enterprise dashboard consisting of multiple AI-powered sustainability modules.
 
@@ -479,7 +481,7 @@ CampusSense AI provides a complete enterprise dashboard consisting of multiple A
 - 🛡 Admin Panel
 ---
 
-<h2 id="database-design">🗄 Database Design</h2>
+## 🗄 Database Design
 
 CampusSense AI stores operational data using **SQLite**.
 
@@ -504,7 +506,7 @@ The database enables historical monitoring, operational auditing, and AI-driven 
 
 ---
 
-<h2 id="machine-learning-models">🧠 Machine Learning Models</h2>
+## 🧠 Machine Learning Models
 
 CampusSense AI integrates multiple AI technologies.
 
@@ -531,86 +533,51 @@ CampusSense AI integrates multiple AI technologies.
 
 ---
 
-<h2 id="screenshots">📸 Screenshots</h2>
-
-> *(Replace the image paths with your own screenshots after uploading them to GitHub.)*
+## 📸 Screenshots
 ---
-
-# 📸 Screenshots
 
 ## 🏠 Home Page
 
 ![Home](assets/screenshots/home.png)
 
----
-
 ## 📊 Dashboard
 
 ![Dashboard](assets/screenshots/dashboard.png)
-
----
 
 ## 💧 Water AI Module
 
 ![Water AI](assets/screenshots/water-ai.png)
 
----
-
 ## ⚡ Electricity AI Module
 
 ![Electricity AI](assets/screenshots/electricity-ai.png)
-
----
-
 ## ♻️ Waste AI Module
 
 ![Waste AI](assets/screenshots/waste-ai.png)
-
----
 
 ## 🤖 AI Sustainability Assistant
 
 ![AI Assistant](assets/screenshots/ai-assistant.png)
 
----
-
 ## 📄 AI Sustainability Report
 
 ![AI Report](assets/screenshots/ai-report.png)
-
----
-
 ## 📈 Analytics Dashboard
 
 ![Analytics](assets/screenshots/analytics.png)
-
----
-
 ## 📜 Prediction History
 
 ![History](assets/screenshots/history.png)
-
----
-
 ## 🔐 Login Page
 
 ![Login](assets/screenshots/login.png)
-
----
-
 ## 📝 Signup Page
 
 ![Signup](assets/screenshots/signup.png)
-
----
-
 ## 🛡️ Admin Panel
 
 ![Admin](assets/screenshots/admin.png)
-
----
-
-<h2 id="future-enhancements">🚀 Future Enhancements</h2>
+## 🚀 Future Enhancements
 
 Future versions of CampusSense AI will include:
 
@@ -627,7 +594,7 @@ Future versions of CampusSense AI will include:
 
 ---
 
-<h2 id="author">👨‍💻 Author</h2>
+## 👨‍💻 Author
 
 ### Himanshu
 
@@ -653,8 +620,7 @@ Shri Ram Group of Colleges, Muzaffarnagar
 - 💻 GitHub: https://github.com/Himanshu-gudiyan
 
 ---
-
-<h2 id="license">📄 License</h2>
+## 📄 License
 
 This project was developed for educational purposes as part of an AI-powered Smart Campus Sustainability initiative.
 
